@@ -1,0 +1,32 @@
+site_name: Your Project
+site_description: Simple example docs powered by MkDocs
+site_url: https://cobotx-zwolle.github.io/test/
+repo_url: https://github.com/cobotx-zwolle/test
+repo_name: cobotx-zwolle/test
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.instant
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - def_list
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Get Started:
+    - Home: index.md
+    - Tutorials: tutorials/index.md
+  - How-To:
+    - how-to/index.md
+  - Concepts:
+    - concepts/index.md
+  - Reference:
+    - reference/index.md
